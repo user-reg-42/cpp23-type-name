@@ -1,0 +1,3 @@
+/home/kali/cpp-public-tools/cpp23-type-name/build/CMakeFiles/demo.dir
+/home/kali/cpp-public-tools/cpp23-type-name/build/CMakeFiles/edit_cache.dir
+/home/kali/cpp-public-tools/cpp23-type-name/build/CMakeFiles/rebuild_cache.dir
